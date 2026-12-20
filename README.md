@@ -8,7 +8,7 @@ Based in Hyderabad, India. Open to entry-level AI/ML engineering, applied AI, ge
 
 [GitHub profile](https://github.com/gurralagayatri2207-ui) · [LinkedIn](https://www.linkedin.com/in/gayatri-sowmya-gurrala-3953873a0)
 
-## Selected projects
+## All projects
 
 | Project | Domain | Evidence |
 |---|---|---|
@@ -17,6 +17,7 @@ Based in Hyderabad, India. Open to entry-level AI/ML engineering, applied AI, ge
 | [Olist ELT](#olist-elt) | Data engineering | 1.55M source records, 26 SQL warehouse models, 217 passing dbt tests |
 | [Brain MRI classification](#brain-mri-classification) | Computer vision | Exploratory CNN and ResNet50 experiments; image-level evaluation |
 | [Bitcoin forecasting](#bitcoin-forecasting) | Time series | Historical market data and actual-vs-predicted visualizations |
+| [RewardStream](#rewardstream) | Backend engineering | Transactional outbox, idempotency, append-only ledger and secure REST APIs |
 
 All results below refer to documented local experiments. They do not represent commercial deployment or professional employment.
 
@@ -52,6 +53,13 @@ These are results from the documented December 13, 2026 experiment on a subset o
 
 [Source code and demo screenshots](https://github.com/gurralagayatri2207-ui/Fraud-Detection-System)
 
+<details>
+<summary>View project screenshot</summary>
+
+![FraudShield transaction replay dashboard](https://github.com/gurralagayatri2207-ui/Fraud-Detection-System/raw/refs/heads/main/docs/screenshots/overview.png)
+
+</details>
+
 ## CiteLens
 
 **Evidence-grounded document search and retrieval-augmented answers**
@@ -74,6 +82,13 @@ flowchart LR
 Measurement includes retrieval quality and citation evaluation. The illustrated FinanceBench run covers 11 of 150 questions whose source documents were available. The default answer provider selects evidence deterministically; optional LLMs select source IDs.
 
 [Source code, architecture, evaluation and demo screenshots](https://github.com/gurralagayatri2207-ui/Cite-Lens)
+
+<details>
+<summary>View project screenshot</summary>
+
+![CiteLens document search answer with a page citation](https://github.com/gurralagayatri2207-ui/Cite-Lens/raw/refs/heads/main/docs/screenshots/cited-answer.png)
+
+</details>
 
 ## Olist ELT
 
@@ -111,6 +126,13 @@ Explores image-level four-class classification with duplicate-aware data audits,
 
 [Source code, audit report and demo screenshots](https://github.com/gurralagayatri2207-ui/Brain-Tumor-Detection)
 
+<details>
+<summary>View project screenshot</summary>
+
+![Research demo showing MRI slice and Grad-CAM explanation](https://github.com/gurralagayatri2207-ui/Brain-Tumor-Detection/raw/refs/heads/main/docs/screenshots/grad-cam.png)
+
+</details>
+
 ## Bitcoin forecasting
 
 **Exploratory historical price prediction**
@@ -118,6 +140,35 @@ Explores image-level four-class classification with duplicate-aware data audits,
 An educational time-series forecasting project with historical market observations and visualizations of actual versus predicted closing prices. The work is a learning exercise, not a trading or investment system.
 
 [Source code and result visualizations](https://github.com/gurralagayatri2207-ui/Bitcoin-Price-Prediction)
+
+## RewardStream
+
+**Transaction-driven loyalty rewards platform**
+
+**Stack:** Java 21, Spring Boot, PostgreSQL, Flyway, Spring Security, Docker Compose, JUnit
+
+**Problem:** Reliably process synthetic purchase events, calculate rewards and provide auditable point balances and redemptions.
+
+**Implementation:** REST APIs, transactional outbox, polling worker, idempotent event consumption, bounded retries, append-only ledger, per-customer concurrency protection and JWT authorization.
+
+```mermaid
+flowchart LR
+    A[Purchase API] --> B[Transaction database and outbox]
+    B --> C[Polling worker]
+    C --> D[Reward rules]
+    D --> E[Rewards ledger]
+```
+
+**Engineering relevance:** Reliability, access controls, data consistency and service design complement the deployment and integration skills needed for applied AI systems. The local demo uses synthetic purchases; it does not process real payments.
+
+[Source code, demo screenshots and verification](https://github.com/gurralagayatri2207-ui/Reward-Stream)
+
+<details>
+<summary>View project screenshot</summary>
+
+![RewardStream member dashboard and points ledger](https://github.com/gurralagayatri2207-ui/Reward-Stream/raw/refs/heads/main/docs/screenshots/member-dashboard.png)
+
+</details>
 
 ## Core technical toolkit
 
@@ -129,8 +180,6 @@ An educational time-series forecasting project with historical market observatio
 | Applied AI | RAG, Qdrant, hybrid retrieval, reranking, evidence validation |
 | Data engineering | Pandas, NumPy, PostgreSQL, dbt, data validation |
 | Engineering | FastAPI, REST APIs, Docker, Git, automated testing |
-
-Supporting backend engineering project: [RewardStream](https://github.com/gurralagayatri2207-ui/Reward-Stream), a simulated transaction-driven loyalty platform.
 
 ## Education
 
