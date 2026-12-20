@@ -8,6 +8,8 @@ Based in Hyderabad, India. Open to entry-level AI/ML engineering, applied AI, ge
 
 [GitHub profile](https://github.com/gurralagayatri2207-ui) · [LinkedIn](https://www.linkedin.com/in/gayatri-sowmya-gurrala-3953873a0)
 
+**[View the portfolio website](https://gurralagayatri2207-ui.github.io/AI-ML-Portfolio/)**
+
 ## All projects
 
 | Project | Domain | Evidence |
